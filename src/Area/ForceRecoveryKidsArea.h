@@ -10,6 +10,8 @@ public:
 
     void init(const al::AreaInitInfo& info) override;
 
+    sead::Vector3f getTargetPos() {return mTargetPos;}
+    sead::Vector3f getTargetUp() {return mTargetUp;}
 private:
     sead::Vector3f mTargetPos;
     sead::Vector3f mTargetUp;

@@ -16,11 +16,13 @@ public:
     bool calcGravityDir(sead::Vector3f*, f32*, const sead::Vector3f&) const;
     bool calcGravityYDir(sead::Vector3f*, f32*) const;
 
-    bool calcSnapPower(sead::Vector3f*, f32*, const sead::Vector3f&, f32);
+    bool calcSnapPower(sead::Vector3f*, f32*, const sead::Vector3f&, f32) const;
     bool calcSnapPowerCube(sead::Vector3f*, f32*, const sead::Vector3f&, f32);
     bool calcSnapPowerCylinder(sead::Vector3f*, f32*, const sead::Vector3f&, f32);
     bool calcSnapPowerDisk(sead::Vector3f*, f32*, const sead::Vector3f&, f32);
 
+    f32 getSurfaceDistance() const{ return mSurfaceDistance;}
+    f32 getGravityOffset() const { return mGravityOffset;}
 private:
     ShapeType mShapeType;
     f32 mSurfaceDistance;

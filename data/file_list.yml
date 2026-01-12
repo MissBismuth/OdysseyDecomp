@@ -152470,7 +152470,7 @@ Util/AreaUtil.o:
   - offset: 0x544be8
     size: 20
     label: _ZN2rs16tryFind2DAreaObjEPKN2al11IUseAreaObjERKN4sead7Vector3IfEE
-    status: NotDecompiled
+    status: Matching
   - offset: 0x544bfc
     size: 180
     label: _ZN2rs16tryFind2DAreaObjEPKN2al9LiveActorEPN4sead7Vector3IfEES7_
@@ -152478,7 +152478,7 @@ Util/AreaUtil.o:
   - offset: 0x544cb0
     size: 60
     label: _ZN2rs17calc2DAreaLockDirEPN4sead7Vector3IfEEPKN2al7AreaObjERKS2_
-    status: NotDecompiled
+    status: Matching
   - offset: 0x544cec
     size: 60
     label: _ZN2rs12get2DAreaPosEPN4sead7Vector3IfEEPKN2al7AreaObjE
@@ -152494,15 +152494,15 @@ Util/AreaUtil.o:
   - offset: 0x544eb0
     size: 152
     label: _ZN2rs12isInWarpAreaEPKN2al9LiveActorE
-    status: NotDecompiled
+    status: Matching
   - offset: 0x544f48
     size: 56
     label: _ZN2rs18isInLowGravityAreaEPKN2al9LiveActorE
-    status: NotDecompiled
+    status: Matching
   - offset: 0x544f80
     size: 56
     label: _ZN2rs18isInItemVanishAreaEPKN2al9LiveActorE
-    status: NotDecompiled
+    status: Matching
   - offset: 0x544fb8
     size: 80
     label: _ZN2rs36tryFindStageMapAreaAndGetPlayerPointEPN4sead7Vector3IfEEPKN2al11IUseAreaObjERKS2_
@@ -152518,7 +152518,7 @@ Util/AreaUtil.o:
   - offset: 0x5451d8
     size: 56
     label: _ZN2rs24isFaceTo2DAreaPushOutDirEPKN2al7AreaObjE
-    status: NotDecompiled
+    status: Matching
   - offset: 0x545210
     size: 196
     label: _ZN2rs17calc2DAreaFreeDirEPN4sead7Vector3IfEEPKN2al7AreaObjERKS2_
@@ -152526,11 +152526,11 @@ Util/AreaUtil.o:
   - offset: 0x5452d4
     size: 60
     label: _ZN2rs17calc2DAreaGravityEPN4sead7Vector3IfEEPKN2al7AreaObjERKS2_
-    status: NotDecompiled
+    status: Matching
   - offset: 0x545310
     size: 28
     label: _ZN2rs19calc2DAreaSnapPowerEPN4sead7Vector3IfEEPfPKN2al7AreaObjERKS2_
-    status: NotDecompiled
+    status: Matching
   - offset: 0x54532c
     size: 156
     label: _ZN2rs25calc2DAreaDistanceGravityEPN4sead7Vector3IfEEPKN2al7AreaObjERKS2_
@@ -152538,11 +152538,11 @@ Util/AreaUtil.o:
   - offset: 0x5453c8
     size: 8
     label: _ZN2rs24get2DAreaSurfaceDistanceEPKN2al7AreaObjE
-    status: NotDecompiled
+    status: Matching
   - offset: 0x5453d0
     size: 24
     label: _ZN2rs34calc2DAreaSnapPowerSurfaceDistanceEPN4sead7Vector3IfEEPfPKN2al7AreaObjERKS2_f
-    status: NotDecompiled
+    status: Matching
   - offset: 0x5453e8
     size: 96
     label: _ZN2rs24calcExtForceAreaVelocityEPN4sead7Vector3IfEEPKN2al11IUseAreaObjERKS2_S9_S9_
